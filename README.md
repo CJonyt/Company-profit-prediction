@@ -48,4 +48,4 @@ The main goal is to analyze how research investment influences company profitabi
 ## 🚀 Run the Project
 1. Clone the repository:
    ```bash
-   git clone https://github.com/CJonYT/Company-Profit-Prediction.git
+   git clone https://github.com/CJonyt/Company-Profit-Prediction.git
